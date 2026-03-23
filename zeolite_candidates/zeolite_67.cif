@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_EuAl2SiBO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   20.13520050
+_cell_length_b   20.13520050
+_cell_length_c   20.13520050
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuAl2SiBO3
+_chemical_formula_sum   'Eu1 Al2 Si1 B1 O3'
+_cell_volume   8163.33982574
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.48362926  0.58956454  0.11382616  1
+  O  O1  1  0.06383752  0.90328291  0.78653417  1
+  O  O2  1  0.13914577  0.05737827  0.32412570  1
+  Al  Al3  1  0.20013090  0.83568914  0.62954312  1
+  Al  Al4  1  0.69094539  0.34434589  0.32016515  1
+  Eu  Eu5  1  0.73839015  0.22867949  0.52582578  1
+  B  B6  1  0.86331835  0.05451063  0.65088290  1
+  O  O7  1  0.85725264  0.87471910  0.27419113  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_PrAlInSiPO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.17293770
+_cell_length_b   15.17293770
+_cell_length_c   15.17293770
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrAlInSiPO3
+_chemical_formula_sum   'Pr1 Al1 In1 Si1 P1 O3'
+_cell_volume   3493.08395575
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.69825046  0.38743812  0.95816007  1
+  O  O1  1  0.20750509  0.17522660  0.47026533  1
+  O  O2  1  0.37931461  0.61237488  0.23566763  1
+  Al  Al3  1  0.80206929  0.57127400  0.30384576  1
+  P  P4  1  0.42229624  0.89673961  0.03030452  1
+  Pr  Pr5  1  0.08373239  0.92296569  0.27297682  1
+  In  In6  1  0.40987897  0.70482556  0.69121976  1
+  O  O7  1  0.08803168  0.66747275  0.01598117  1

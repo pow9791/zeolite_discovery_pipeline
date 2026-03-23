@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_HoAlSiBiSO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   16.28586472
+_cell_length_b   16.28586472
+_cell_length_c   16.28586472
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoAlSiBiSO3
+_chemical_formula_sum   'Ho1 Al1 Si1 Bi1 S1 O3'
+_cell_volume   4319.48995916
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.99765994  0.88243057  0.97315268  1
+  O  O1  1  0.12581844  0.46369330  0.63182457  1
+  O  O2  1  0.84038250  0.96151729  0.47513135  1
+  Al  Al3  1  0.68005234  0.84811156  0.02985937  1
+  Ho  Ho4  1  0.45529556  0.44846677  0.22978842  1
+  Bi  Bi5  1  0.90085743  0.35907671  0.88111339  1
+  S  S6  1  0.19465979  0.25605026  0.57218430  1
+  O  O7  1  0.35991600  0.45128427  0.75148113  1

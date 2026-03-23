@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_SrAlSiBRuO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   18.65788673
+_cell_length_b   18.65788673
+_cell_length_c   18.65788673
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrAlSiBRuO3
+_chemical_formula_sum   'Sr1 Al1 Si1 B1 Ru1 O3'
+_cell_volume   6495.12264912
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.19179202  0.71838203  0.35835343  1
+  O  O1  1  0.55340847  0.27482846  0.51750069  1
+  O  O2  1  0.50462123  0.37562754  0.40783547  1
+  Al  Al3  1  0.92715140  0.64153675  0.67564639  1
+  Sr  Sr4  1  0.09537389  0.18482960  0.79222808  1
+  Ru  Ru5  1  0.22277220  0.07303347  0.92602266  1
+  B  B6  1  0.21769547  0.21607085  0.40649066  1
+  O  O7  1  0.95527946  0.22576984  0.42017091  1

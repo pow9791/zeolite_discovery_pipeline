@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TaAlSiCSO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   20.09321984
+_cell_length_b   20.09321984
+_cell_length_c   20.09321984
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaAlSiCSO3
+_chemical_formula_sum   'Ta1 Al1 Si1 C1 S1 O3'
+_cell_volume   8112.38601446
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.03175736  0.85344361  0.65737284  1
+  O  O1  1  0.36068677  0.71108653  0.20045751  1
+  O  O2  1  0.78775117  0.36380772  0.10431341  1
+  Al  Al3  1  0.52972249  0.60859162  0.18904346  1
+  S  S4  1  0.05037990  0.38095535  0.48059291  1
+  Ta  Ta5  1  0.96074333  0.92976506  0.20896710  1
+  C  C6  1  0.88863400  0.29813888  0.52915661  1
+  O  O7  1  0.70596628  0.47467611  0.98170711  1

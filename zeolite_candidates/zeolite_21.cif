@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_EuYAlReSiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   16.55108700
+_cell_length_b   16.55108700
+_cell_length_c   16.55108700
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuYAlReSiO3
+_chemical_formula_sum   'Eu1 Y1 Al1 Re1 Si1 O3'
+_cell_volume   4533.97963341
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.46191883  0.94712962  0.37671018  1
+  O  O1  1  0.12864481  0.02077593  0.70538959  1
+  O  O2  1  0.83135385  0.18208001  0.28815022  1
+  Al  Al3  1  0.34811811  0.17482939  0.42009029  1
+  Re  Re4  1  0.23675619  0.88983307  0.84119248  1
+  Eu  Eu5  1  0.45479072  0.21520686  0.06883386  1
+  Y  Y6  1  0.38510841  0.50645929  0.36423673  1
+  O  O7  1  0.53874443  0.15651546  0.02637823  1

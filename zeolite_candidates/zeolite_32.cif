@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_AlInSiTcSbO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   15.57161064
+_cell_length_b   15.57161064
+_cell_length_c   15.57161064
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlInSiTcSbO3
+_chemical_formula_sum   'Al1 In1 Si1 Tc1 Sb1 O3'
+_cell_volume   3775.72718957
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.88703837  0.23024856  0.46301819  1
+  O  O1  1  0.85679503  0.14870236  0.72248511  1
+  O  O2  1  0.65694009  0.77727881  0.81060730  1
+  Al  Al3  1  0.27633790  0.16036509  0.11947203  1
+  Tc  Tc4  1  0.36707779  0.02916043  0.12252930  1
+  In  In5  1  0.79551937  0.77732578  0.08213335  1
+  Sb  Sb6  1  0.82054812  0.92767164  0.19620654  1
+  O  O7  1  0.85209329  0.90099487  0.15366174  1

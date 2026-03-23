@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_CaTbAlSiWO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   20.76564698
+_cell_length_b   20.76564698
+_cell_length_c   20.76564698
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTbAlSiWO3
+_chemical_formula_sum   'Ca1 Tb1 Al1 Si1 W1 O3'
+_cell_volume   8954.39812337
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.07794467  0.19399980  0.41319532  1
+  O  O1  1  0.32154781  0.37376314  0.03370685  1
+  O  O2  1  0.67464282  0.32032663  0.93437219  1
+  Al  Al3  1  0.15551300  0.42707749  0.35129256  1
+  Ca  Ca4  1  0.51697890  0.92972788  0.29036757  1
+  W  W5  1  0.33841414  0.66894437  0.65700889  1
+  Tb  Tb6  1  0.16484553  0.22354805  0.94408254  1
+  O  O7  1  0.33277351  0.02882927  0.37201408  1

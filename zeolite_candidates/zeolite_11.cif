@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_SrTbTmAlSiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   19.15150993
+_cell_length_b   19.15150993
+_cell_length_c   19.15150993
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrTbTmAlSiO3
+_chemical_formula_sum   'Sr1 Tb1 Tm1 Al1 Si1 O3'
+_cell_volume   7024.39717797
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.55038160  0.34561880  0.88179845  1
+  O  O1  1  0.54564886  0.08679015  0.54182876  1
+  O  O2  1  0.55992557  0.61171130  0.85630192  1
+  Al  Al3  1  0.65595202  0.02175463  0.89844951  1
+  Sr  Sr4  1  0.06272528  0.37452558  0.70181170  1
+  Tb  Tb5  1  0.33866560  0.11165071  0.42425201  1
+  Tm  Tm6  1  0.27805941  0.93212968  0.67661758  1
+  O  O7  1  0.50946702  0.52163579  0.94658083  1

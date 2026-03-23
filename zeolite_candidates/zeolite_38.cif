@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_AlGaSiAuCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   20.38468572
+_cell_length_b   20.38468572
+_cell_length_c   20.38468572
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlGaSiAuCO3
+_chemical_formula_sum   'Al1 Ga1 Si1 Au1 C1 O3'
+_cell_volume   8470.55877214
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.85024147  0.51852114  0.59605164  1
+  O  O1  1  0.77400656  0.04055372  0.01118295  1
+  O  O2  1  0.34500565  0.47746124  0.44635384  1
+  Al  Al3  1  0.64725095  0.52433759  0.90902503  1
+  Au  Au4  1  0.19029289  0.07602367  0.56343557  1
+  C  C5  1  0.15294109  0.19543289  0.39151324  1
+  Ga  Ga6  1  0.79910285  0.31170381  0.60334983  1
+  O  O7  1  0.32519634  0.79977636  0.35223459  1

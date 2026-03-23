@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_MgMnAlCdSiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   12.68935569
+_cell_length_b   12.68935569
+_cell_length_c   12.68935569
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgMnAlCdSiO3
+_chemical_formula_sum   'Mg1 Mn1 Al1 Cd1 Si1 O3'
+_cell_volume   2043.23685391
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.49362024  0.47252935  0.93613535  1
+  O  O1  1  0.48888676  0.75288033  0.95237144  1
+  O  O2  1  0.02433479  0.74453421  0.57974107  1
+  Al  Al3  1  0.09041811  0.68431591  0.56066527  1
+  Mg  Mg4  1  0.02934178  0.53872885  0.92883387  1
+  Mn  Mn5  1  0.31124230  0.56315851  0.75465578  1
+  Cd  Cd6  1  0.33371750  0.75414282  0.70521852  1
+  O  O7  1  0.49219547  0.72221559  0.37932800  1
